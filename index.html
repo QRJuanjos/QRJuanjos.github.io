@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Redirigiendo...</title>
+    <style>
+      body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #4caf50, #2e7d32);
+        font-family: Arial, sans-serif;
+        color: white;
+      }
+
+      .banner {
+        text-align: center;
+      }
+
+      .loader {
+        border: 6px solid rgba(255, 255, 255, 0.3);
+        border-top: 6px solid #fff;
+        border-radius: 50%;
+        width: 60px;
+        height: 60px;
+        animation: spin 1s linear infinite;
+        margin: 0 auto 15px;
+      }
+
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+
+      h1 {
+        font-size: 1.5em;
+        font-weight: normal;
+      }
+    </style>
+
+    <script>
+      setTimeout(function () {
+        window.location.href = "https://docs.google.com/forms/d/1XfZkm879Oqt1QBOe5DMDpn_bmE2FJBv1DWepTufSpb4/edit?usp=drivesdk";
+      }, 2000); // redirige después de 2 segundos
+    </script>
+  </head>
+
+  <body>
+    <div class="banner">
+      <div class="loader"></div>
+      <h1>Redirigiendo al formulario...</h1>
+    </div>
+  </body>
+</html>
